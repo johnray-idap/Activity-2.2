@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #efd9b4;
+  color: #5b3a1e;
+  text-align: center;
+}
+
+header {
+  background: #8b5e3c;
+  color: white;
+  padding: 25px;
+}
+
+section, .visit {
+  background: #f7e7ce;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.card, .item {
+  background: #fff6e5;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+a {
+  color: #8b5e3c;
+  font-weight: bold;
+}
