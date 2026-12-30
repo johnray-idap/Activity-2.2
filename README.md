@@ -1,2 +1,2 @@
-# Activity-2.2
-Simply bakes site
+# Activity 2.2
+Bakes! site
